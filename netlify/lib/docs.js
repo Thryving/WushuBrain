@@ -146,13 +146,13 @@ function build(kind, reg, settings) {
       `     Please use your invoice number (${reg.invoiceNo}) as the payment reference`,
       '2) For Payment by InterBank Transfer:', '     Beneficiary Name: Thryving Pte Ltd', '     Bank Name: OCBC', '     Account Number: 604642264001 - SGD',
       '     Bank Code: 7339   Branch Code: 604', '     Bank Address: OCBC Bank, 65 Chulia Street, OCBC Centre, Singapore 049513', '     SWIFT BIC Code: OCBCSGSG',
-      '3) Venue: Yuanju 缘聚, 12 Arumugam Road, LTC Bldg B, #01-01A, Singapore 409958', '     21–23 Dec 2026 (Mon–Wed) · full schedule on the course website',
+      '3) Venue: Yuanju Wellness 缘聚, 12 Arumugam Road, #01-01A, LTC Building B, Singapore 409958', '     2-min walk from MacPherson MRT (Exit B)', '     21–23 Dec 2026 (Mon–Wed) · full schedule on the course website',
       '4) For questions on this invoice, please contact Dr. Jasmine Low at +65 9340 0272',
       '5) This is a computer generated invoice. No signature is required'
     ] : [
       '1) Payment received with thanks. This receipt confirms your seat(s) for the programme.',
       '2) Programme: 21–23 Dec 2026 (Mon–Wed) · full schedule on the course website',
-      '3) Venue: Yuanju 缘聚, 12 Arumugam Road, LTC Bldg B, #01-01A, Singapore 409958',
+      '3) Venue: Yuanju Wellness 缘聚, 12 Arumugam Road, #01-01A, LTC Building B, Singapore 409958', '     2-min walk from MacPherson MRT (Exit B)',
       '4) Please wear comfortable clothing and sports shoes; bring a water bottle and notebook.',
       '5) For questions, please contact Dr. Jasmine Low at +65 9340 0272',
       '6) This is a computer generated receipt. No signature is required'
@@ -199,7 +199,7 @@ async function sendDoc(kind, reg, pdf) {
 <p>我们已收到您的付款，谢谢！附件为您的收据 <b>${no}</b>，您的名额已确认。期待12月21日与您相见！</p>
 <hr>
 <p>Dear ${name},</p>
-<p>We have received your payment — thank you! Please find attached your receipt <b>${no}</b>. Your seat(s) are confirmed for 21–23 Dec 2026 at Yuanju 缘聚, 12 Arumugam Road, #01-01A.</p>
+<p>We have received your payment — thank you! Please find attached your receipt <b>${no}</b>. Your seat(s) are confirmed for 21–23 Dec 2026 at Yuanju Wellness 缘聚, 12 Arumugam Road, #01-01A, LTC Building B, Singapore 409958 (2-min walk from MacPherson MRT, Exit B).</p>
 <p>Questions? WhatsApp Dr. Jasmine Low at +65 9340 0272.</p>
 <p>动脑 · 动身 · 动未来<br>Move the Mind · Move the Body · Move the Future</p>
 <p>ThrYving Pte Ltd</p>`;
